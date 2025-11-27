@@ -2,6 +2,7 @@ package guru.springframework.springaiintro.controllers;
 
 import guru.springframework.springaiintro.model.*;
 import guru.springframework.springaiintro.services.OpenAIService;
+import lombok.extern.slf4j.Slf4j;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RestController;
@@ -9,6 +10,7 @@ import org.springframework.web.bind.annotation.RestController;
 /**
  * Created by jt, Spring Framework Guru.
  */
+@Slf4j
 @RestController
 public class QuestionController {
     private final OpenAIService openAIService;
